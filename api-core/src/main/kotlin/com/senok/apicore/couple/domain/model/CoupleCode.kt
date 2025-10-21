@@ -17,9 +17,9 @@ class CoupleCode(
         ): CoupleCode {
 
             return CoupleCode(
-                coupleId = coupleId,
-                code = UUID.randomUUID().toString(),
-                expiredAt = LocalDateTime.now().plusDays(CoupleConstant.expiredDay)
+                coupleId,
+                UUID.randomUUID().toString(),
+                LocalDateTime.now().plusDays(CoupleConstant.expiredDay)
             )
         }
     }
